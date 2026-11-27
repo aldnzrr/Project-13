@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Altaire — Penerbangan Privat &amp; Charter Jet Eksklusif</title>
+  <meta name="description" content="Altaire menghadirkan penerbangan privat dan charter jet eksklusif dari Jakarta ke seluruh dunia. Tenang, presisi, tak lekang waktu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..600&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2312100e'/%3E%3Cpath d='M16 5l2.2 8.8L27 16l-8.8 2.2L16 27l-2.2-8.8L5 16l8.8-2.2z' fill='%23f7f2e8'/%3E%3C/svg%3E">
+</head>
+<body class="is-locked">
+
+  <!-- Cursor -->
+  <div class="cursor" aria-hidden="true"><div class="cursor__ring"><span class="cursor__label t-small"></span></div><div class="cursor__dot"></div></div>
+
+  <!-- Preloader -->
+  <div class="preloader on-dark" aria-hidden="true">
+    <div class="preloader__logo t-wide">
+      <span style="--i:0">A</span><span style="--i:1">L</span><span style="--i:2">T</span><span style="--i:3">A</span><span style="--i:4">I</span><span style="--i:5">R</span><span style="--i:6">E</span>
+    </div>
+    <div class="preloader__count t-small"><span class="js-count">0</span>%</div>
+  </div>
+
+  <!-- Header -->
+  <header class="header t-small">
+    <nav class="header__nav" aria-label="Utama">
+      <a class="u-link" href="#tentang">Tentang</a>
+      <a class="u-link" href="#armada">Armada</a>
+      <a class="u-link" href="#rute">Rute</a>
+      <a class="u-link" href="#layanan">Layanan</a>
+    </nav>
+    <a href="#top" class="header__logo t-wide" aria-label="Altaire — beranda">
+      <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3l2.6 10.4L29 16l-10.4 2.6L16 29l-2.6-10.4L3 16l10.4-2.6z"/></svg>
+      Altaire
+    </a>
+    <div class="header__right">
+      <button class="btn btn--light js-open-modal" data-magnetic style="--h:2.6rem"><span>Pesan Penerbangan</span></button>
+      <button class="burger js-burger" aria-label="Menu"><i></i><i></i></button>
+    </div>
+  </header>
+
+  <div class="menu t-wide">
+    <a href="#tentang">Tentang</a>
+    <a href="#armada">Armada</a>
+    <a href="#rute">Rute</a>
+    <a href="#layanan">Layanan</a>
+    <a href="#" class="js-open-modal">Pesan</a>
+  </div>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__media" data-parallax="0.25">
+        <img src="img/hero.jpg" alt="Jet privat berwarna emas terbang di langit biru" fetchpriority="high">
+      </div>
+      <div class="hero__clouds" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="hero__shade js-hero-shade"></div>
+      <div class="hero__glint" aria-hidden="true"></div>
+
+      <div class="hero__head js-hero-head">
+        <div class="hero__meta t-small" data-reveal style="--d:.5s">
+          <span>06°15′S · 106°53′E</span>
+          <span class="hero__ticker"><span class="js-ticker">Penerbangan privat &amp; charter jet</span></span>
+          <span class="hero__clock">Jakarta <b class="js-clock">--:--</b></span>
+        </div>
+        <h1 class="sr-only">Altaire — Penerbangan Privat &amp; Charter Jet Eksklusif</h1>
+      </div>
+
+      <div class="hero__foot js-hero-content">
+        <p class="hero__sub t-lead lines" data-lines>
+          <span class="ln"><span>Penerbangan privat</span></span>
+          <span class="ln"><span>bagi yang <em>menghargai waktu.</em></span></span>
+        </p>
+        <div class="hero__actions" data-reveal style="--d:.7s">
+          <button class="btn btn--light js-open-modal" data-magnetic><span>Pesan penerbangan</span>
+            <svg class="arrow" viewBox="0 0 32 12" fill="none" stroke="currentColor"><path d="M0 6h30M25 1l5 5-5 5"/></svg>
+          </button>        </div>
+      </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="section intro" id="tentang">
+      <div class="container">
+        <div class="eyebrow t-small" data-reveal data-line>Tentang · Sejak 2009</div>
+        <p class="intro__lead t-lead-lg" data-scrub>Bukan sekadar perjalanan. Sebuah ruang pribadi yang melayang di atas awan — <em>sepenuhnya milik Anda,</em> dari pintu rumah hingga tujuan.</p>
+      </div>
+      <div class="container intro__row">
+        <div class="intro__big media" data-mask data-cursor="Kabin"><img src="img/intro.jpg" alt="Kabin jet privat dengan sofa dan meja" loading="lazy" data-parallax="0.08"></div>
+        <div class="intro__side">
+          <div class="intro__small media" data-mask data-cursor="Kabin"><img src="img/svc-dining.jpg" alt="Kursi kulit dan meja makan di kabin" loading="lazy" data-parallax="0.06"></div>
+          <div class="intro__texts">
+            <p class="t-default" data-reveal>Altaire lahir dari satu gagasan sederhana: waktu adalah kemewahan terbesar. Dari terminal privat hingga kabin yang hening, setiap detail diatur agar Anda tak perlu memikirkannya.</p>
+            <p class="t-default muted" data-reveal style="--d:.15s">Kami terbang ke lebih dari 1.200 bandara di 140 negara, dengan kru yang mengenal nama — dan selera kopi — Anda.</p>
+          </div>
+          <div class="mini-stats">
+            <div data-reveal data-line><span class="t-num-sm"><span class="js-counter" data-to="1200" data-format="1">0</span>+</span><span class="t-small muted">bandara</span></div>
+            <div data-reveal data-line style="--d:.1s"><span class="t-num-sm js-counter" data-to="140">0</span><span class="t-small muted">negara</span></div>
+            <div data-reveal data-line style="--d:.2s"><span class="t-num-sm js-counter" data-to="15">0</span><span class="t-small muted">menit check-in</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FLEET -->
+    <section class="section on-dark fleet" id="armada">
+      <div class="container">
+        <div class="eyebrow t-small" data-reveal data-line>Armada</div>
+        <div class="giant" data-split data-drift="6">Armada</div>
+        <div class="fleet__wide media" data-mask data-cursor="Armada">
+          <img src="img/fleet-wide.jpg" alt="Jet bisnis jarak jauh terparkir di apron" loading="lazy" data-parallax="0.12">
+          <div class="fleet__caption t-small"><span>Trijet jarak jauh</span><span>01 / 38</span></div>
+        </div>
+        <div class="fleet__grid">
+          <div class="fleet__left">
+            <div class="fleet__texts">
+              <p class="t-default" data-reveal>Bentuk ramping setiap pesawat kami mengikuti arketipe aerodinamika paling murni — tanpa ornamen berlebihan.</p>
+              <p class="t-default muted" data-reveal style="--d:.15s">Sayap bersudut tinggi dan mesin generasi terbaru menjadikan setiap jet senyap di dalam dan efisien di udara.</p>
+            </div>
+            <ul class="fleet__list">
+              <li data-reveal data-line><span class="t-small muted">01</span><span class="t-lead">Light Jet</span><span class="t-small">3.700 km</span></li>
+              <li data-reveal data-line style="--d:.08s"><span class="t-small muted">02</span><span class="t-lead">Midsize</span><span class="t-small">5.400 km</span></li>
+              <li data-reveal data-line style="--d:.16s"><span class="t-small muted">03</span><span class="t-lead">Heavy Jet</span><span class="t-small">11.900 km</span></li>
+              <li data-reveal data-line style="--d:.24s"><span class="t-small muted">04</span><span class="t-lead">Ultra Long Range</span><span class="t-small">14.260 km</span></li>
+            </ul>
+          </div>
+          <div class="fleet__right media" data-mask data-cursor="Terbang"><img src="img/fleet-detail.jpg" alt="Jet privat trijet sedang terbang di langit biru" loading="lazy" data-parallax="0.08"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEWS -->
+    <section class="views">
+      <div class="views__sticky">
+        <div class="media"><img src="img/window.jpg" alt="Pemandangan awan dari jendela pesawat" loading="lazy" class="js-zoom"></div>
+        <div class="views__shade"></div>
+        <div class="views__text js-views-text">
+          <div class="t-small" data-reveal>Pemandangan</div>
+          <p class="t-lead-lg lines" data-lines>
+            <span class="ln"><span>Di ketinggian 51.000 kaki</span></span>
+            <span class="ln"><span>jendela panorama menyajikan langit</span></span>
+            <span class="ln"><span><em>yang hanya dilihat segelintir orang</em></span></span>
+          </p>
+        </div>
+        <div class="views__alt t-small"><span>Ketinggian</span><b class="t-num-sm js-alt">0</b><span>kaki</span></div>
+      </div>
+    </section>
+
+    <!-- ROUTES -->
+    <section class="section on-dark" id="rute">
+      <div class="container">
+        <div class="eyebrow t-small" data-reveal data-line>Rute</div>
+        <div class="routes__head">
+          <p class="t-lead lines" data-lines>
+            <span class="ln"><span>Dari terminal privat Halim,</span></span>
+            <span class="ln"><span>dunia hanya berjarak beberapa jam.</span></span>
+          </p>
+          <p class="t-default muted" data-reveal>Tanpa antrean, tanpa transit. Anda tiba lima belas menit sebelum lepas landas — dan mesin sudah menyala.</p>
+        </div>
+
+        <div class="routes__group" data-reveal data-line>
+          <div class="routes__group-title">
+            <div class="t-small muted">untuk urusan</div>
+            <div class="t-lead"><em>bisnis</em></div>
+          </div>
+          <div class="routes__list">
+            <div class="route"><div class="route__time"><b>1:45</b><span class="t-small">jam</span></div><div class="t-default">Jakarta — Singapura</div></div>
+            <div class="route"><div class="route__time"><b>7:10</b><span class="t-small">jam</span></div><div class="t-default">Jakarta — Tokyo</div></div>
+            <div class="route"><div class="route__time"><b>8:30</b><span class="t-small">jam</span></div><div class="t-default">Jakarta — Dubai</div></div>
+          </div>
+        </div>
+        <div class="routes__group" data-reveal data-line>
+          <div class="routes__group-title">
+            <div class="t-small muted">untuk pelarian</div>
+            <div class="t-lead"><em>yang tenang</em></div>
+          </div>
+          <div class="routes__list">
+            <div class="route"><div class="route__time"><b>1:50</b><span class="t-small">jam</span></div><div class="t-default">Jakarta — Bali</div></div>
+            <div class="route"><div class="route__time"><b>2:40</b><span class="t-small">jam</span></div><div class="t-default">Jakarta — Labuan Bajo</div></div>
+            <div class="route"><div class="route__time"><b>6:20</b><span class="t-small">jam</span></div><div class="t-default">Jakarta — Maladewa</div></div>
+          </div>
+        </div>
+
+        <div class="routes__map" data-reveal-map>
+          <svg viewBox="0 0 1200 380" aria-hidden="true">
+            <path class="arc" d="M300 300 Q 450 120 620 250"/>
+            <path class="arc" d="M300 300 Q 600 -40 980 90"/>
+            <path class="arc" d="M300 300 Q 160 120 60 170"/>
+            <path class="arc" d="M300 300 Q 520 330 760 320"/>
+            <path id="r1" class="arc-solid" style="--len:420" d="M300 300 Q 450 120 620 250"/>
+            <path id="r2" class="arc-solid" style="--len:800" d="M300 300 Q 600 -40 980 90"/>
+            <path id="r3" class="arc-solid" style="--len:300" d="M300 300 Q 160 120 60 170"/>
+            <path id="r4" class="arc-solid" style="--len:470" d="M300 300 Q 520 330 760 320"/>
+            <g class="plane"><path d="M-7 0 L7 0 M2 -5 L5 0 L2 5 M-6 -3 L-4 0 L-6 3" /><animateMotion dur="7s" repeatCount="indefinite" rotate="auto"><mpath href="#r2"/></animateMotion></g>
+            <g class="plane"><path d="M-7 0 L7 0 M2 -5 L5 0 L2 5 M-6 -3 L-4 0 L-6 3" /><animateMotion dur="4.5s" begin="1s" repeatCount="indefinite" rotate="auto"><mpath href="#r1"/></animateMotion></g>
+            <g class="plane"><path d="M-7 0 L7 0 M2 -5 L5 0 L2 5 M-6 -3 L-4 0 L-6 3" /><animateMotion dur="5s" begin="2s" repeatCount="indefinite" rotate="auto"><mpath href="#r3"/></animateMotion></g>
+            <g class="plane"><path d="M-7 0 L7 0 M2 -5 L5 0 L2 5 M-6 -3 L-4 0 L-6 3" /><animateMotion dur="5.5s" begin=".5s" repeatCount="indefinite" rotate="auto"><mpath href="#r4"/></animateMotion></g>
+            <circle class="pulse" cx="300" cy="300" r="5"/>
+            <circle class="dot" cx="300" cy="300" r="5"/>
+            <circle class="dot" cx="620" cy="250" r="3"/><circle class="dot" cx="980" cy="90" r="3"/>
+            <circle class="dot" cx="60" cy="170" r="3"/><circle class="dot" cx="760" cy="320" r="3"/>
+            <text x="300" y="335" text-anchor="middle">JAKARTA · HLP</text>
+            <text x="620" y="232" text-anchor="middle">SINGAPURA</text>
+            <text x="980" y="72" text-anchor="middle">TOKYO</text>
+            <text x="60" y="152" text-anchor="middle">DUBAI</text>
+            <text x="760" y="352" text-anchor="middle">BALI</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee on-dark t-small" aria-hidden="true">
+      <div class="marquee__track js-marquee">
+        <span>Charter sekali jalan</span><span>Pulang-pergi</span><span>Multi-kota</span><span>Empty leg</span><span>Keanggotaan jet card</span><span>Evakuasi medis</span><span>Kargo bernilai tinggi</span>
+        <span>Charter sekali jalan</span><span>Pulang-pergi</span><span>Multi-kota</span><span>Empty leg</span><span>Keanggotaan jet card</span><span>Evakuasi medis</span><span>Kargo bernilai tinggi</span>
+      </div>
+    </div>
+
+    <!-- CABIN -->
+    <section class="section">
+      <div class="container">
+        <div class="eyebrow t-small" data-reveal data-line>Kabin</div>
+        <div class="giant" data-split data-drift="-6">Kabin</div>
+        <div class="exp">
+          <div class="exp__left media" data-mask data-cursor="Kabin"><img src="img/cabin.jpg" alt="Interior kabin jet privat" loading="lazy" data-parallax="0.08"></div>
+          <div class="exp__right">
+            <p class="t-lead lines" data-lines>
+              <span class="ln"><span>Interior kami terinspirasi</span></span>
+              <span class="ln"><span>arsitektur klasik, namun</span></span>
+              <span class="ln"><span>merayakan <em>minimalisme modern.</em></span></span>
+            </p>
+            <div class="exp__img media" data-mask data-cursor="Kabin"><img src="img/clouds.jpg" alt="Kabin jet dengan kursi kulit abu-abu" loading="lazy" data-parallax="0.06"></div>
+            <div class="exp__texts">
+              <p class="t-default" data-reveal>Kulit Italia jahitan tangan, veneer kayu walnut, dan linen yang disetrika sesaat sebelum Anda naik.</p>
+              <p class="t-default muted" data-reveal style="--d:.15s">Keheningan kabin hanya 45 desibel — cukup sunyi untuk tidur, berpikir, atau sekadar menikmati diam.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- A DAY (horizontal) -->
+    <section class="hscroll on-dark js-hscroll">
+      <div class="hscroll__sticky">
+        <div class="hscroll__head">
+          <div class="t-small">Satu hari bersama Altaire</div>
+          <div class="hscroll__progress"><i class="js-hprogress"></i></div>
+          <div class="t-small muted">Geser untuk melanjutkan →</div>
+        </div>
+        <div class="hscroll__track js-htrack">
+          <div class="hcard hcard--intro">
+            <p class="t-lead-lg">Dari pintu rumah hingga tujuan — <em>tanpa satu pun antrean.</em></p>
+          </div>
+          <article class="hcard">
+            <div class="hcard__time t-wide">07:30</div>
+            <div class="hcard__img media" data-cursor="Geser"><img src="img/svc-ground.jpg" alt="Jet menunggu di apron" loading="lazy"></div>
+            <h3>Penjemputan</h3>
+            <p class="t-default muted">Sedan kami menjemput di rumah. Bagasi diurus sepenuhnya, Anda cukup duduk.</p>
+          </article>
+          <article class="hcard">
+            <div class="hcard__time t-wide">08:10</div>
+            <div class="hcard__img media" data-cursor="Geser"><img src="img/lounge.jpg" alt="Lounge terminal privat" loading="lazy"></div>
+            <h3>Terminal privat</h3>
+            <p class="t-default muted">Imigrasi dan keamanan selesai dalam hitungan menit, sambil menikmati kopi.</p>
+          </article>
+          <article class="hcard">
+            <div class="hcard__time t-wide">08:30</div>
+            <div class="hcard__img media" data-cursor="Geser"><img src="img/tl-board.jpg" alt="Jet lepas landas" loading="lazy"></div>
+            <h3>Lepas landas</h3>
+            <p class="t-default muted">Slot sudah diamankan. Tidak ada gerbang, tidak ada panggilan terakhir.</p>
+          </article>
+          <article class="hcard">
+            <div class="hcard__time t-wide">10:00</div>
+            <div class="hcard__img media" data-cursor="Geser"><img src="img/svc-sky.jpg" alt="Matahari di atas awan" loading="lazy"></div>
+            <h3>Santap pagi</h3>
+            <p class="t-default muted">Menu disiapkan koki pilihan Anda — dihidangkan di atas lautan awan.</p>
+          </article>
+          <article class="hcard">
+            <div class="hcard__time t-wide">11:45</div>
+            <div class="hcard__img media" data-cursor="Geser"><img src="img/jet-ultra.jpg" alt="Jet mendekati landasan" loading="lazy"></div>
+            <h3>Tiba</h3>
+            <p class="t-default muted">Mobil sudah menunggu di sisi pesawat. Rapat Anda dimulai tepat waktu.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FLEET CATALOG -->
+    <section class="section on-beige" id="pesawat">
+      <div class="container">
+        <div class="eyebrow t-small" data-reveal data-line>Jet</div>
+        <h2 class="lines" data-lines>
+          <span class="ln"><span>Pesawat</span></span>
+          <span class="ln"><span class="t-lead-lg" style="text-transform:none;font-family:var(--f-serif)">dengan kabin berdiri penuh dan jendela panorama</span></span>
+        </h2>
+
+        <div class="stats">
+          <div class="stat" data-reveal data-line><span class="t-small">mulai dari</span><div class="stat__num"><span class="t-num js-counter" data-to="4">0</span><small>jam</small></div><span class="t-default">pemberitahuan sebelum lepas landas</span></div>
+          <div class="stat" data-reveal data-line style="--d:.1s"><span class="t-small">hingga</span><div class="stat__num"><span class="t-num js-counter" data-to="19">0</span><small>tamu</small></div><span class="t-default">dalam satu kabin, dengan tempat tidur penuh</span></div>
+          <div class="stat" data-reveal data-line style="--d:.2s"><span class="t-small">jangkauan</span><div class="stat__num"><span class="t-num js-counter" data-to="14260" data-format="1">0</span><small>km</small></div><span class="t-default">tanpa henti — Jakarta ke London</span></div>
+          <div class="stat" data-reveal data-line style="--d:.3s"><span class="t-small">armada</span><div class="stat__num"><span class="t-num js-counter" data-to="38">0</span><small>jet</small></div><span class="t-default">siap terbang dari 6 basis di Asia</span></div>
+        </div>
+
+        <div class="catalog">
+          <div class="catalog__tabs t-small" role="tablist">
+            <button class="tab is-active" data-tab="0" role="tab"><span>01 — Light Jet</span><i></i></button>
+            <button class="tab" data-tab="1" role="tab"><span>02 — Midsize</span><i></i></button>
+            <button class="tab" data-tab="2" role="tab"><span>03 — Heavy Jet</span><i></i></button>
+            <button class="tab" data-tab="3" role="tab"><span>04 — Ultra Long Range</span><i></i></button>
+            <div class="catalog__auto"><i class="js-tab-timer"></i></div>
+          </div>
+          <div class="catalog__stage">
+            <div class="catalog__img" data-cursor="Detail">
+              <img class="is-active" src="img/jet-light.jpg" alt="Light jet" loading="lazy">
+              <img src="img/jet-mid.jpg" alt="Midsize jet" loading="lazy">
+              <img src="img/jet-heavy.jpg" alt="Heavy jet" loading="lazy">
+              <img src="img/jet-ultra.jpg" alt="Ultra long range jet" loading="lazy">
+              <div class="catalog__count t-wide"><span class="js-tab-num">01</span><small>/04</small></div>
+            </div>
+            <div class="catalog__info">
+              <div class="panel is-active">
+                <p class="t-lead">Lincah untuk rute regional.</p>
+                <div class="spec t-small"><span class="muted">Tamu</span><span>6–8</span><span class="muted">Jangkauan</span><span>3.700 km</span><span class="muted">Contoh rute</span><span>Jakarta — Bali</span></div>
+              </div>
+              <div class="panel">
+                <p class="t-lead">Kabin lega, langkah lebih jauh.</p>
+                <div class="spec t-small"><span class="muted">Tamu</span><span>8–9</span><span class="muted">Jangkauan</span><span>5.400 km</span><span class="muted">Contoh rute</span><span>Jakarta — Hong Kong</span></div>
+              </div>
+              <div class="panel">
+                <p class="t-lead">Tiga zona kabin, satu kamar tidur.</p>
+                <div class="spec t-small"><span class="muted">Tamu</span><span>12–14</span><span class="muted">Jangkauan</span><span>11.900 km</span><span class="muted">Contoh rute</span><span>Jakarta — Dubai</span></div>
+              </div>
+              <div class="panel">
+                <p class="t-lead">Rumah kedua di atas awan.</p>
+                <div class="spec t-small"><span class="muted">Tamu</span><span>14–19</span><span class="muted">Jangkauan</span><span>14.260 km</span><span class="muted">Contoh rute</span><span>Jakarta — London</span></div>
+              </div>
+              <button class="btn btn--dark js-open-modal" data-magnetic><span>Minta penawaran</span>
+                <svg class="arrow" viewBox="0 0 32 12" fill="none" stroke="currentColor"><path d="M0 6h30M25 1l5 5-5 5"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOUNGE -->
+    <section class="section">
+      <div class="container">
+        <div class="eyebrow t-small" data-reveal data-line>Terminal privat</div>
+        <div class="giant" data-split data-drift="6">Lounge</div>
+        <div class="lounge">
+          <div class="lounge__left">
+            <p class="t-small muted" data-reveal>suasana yang menyelimuti</p>
+            <p class="t-lead lines" data-lines>
+              <span class="ln"><span>Marmer bermotif, cahaya lembut,</span></span>
+              <span class="ln"><span>dan furnitur ikonik — tempat</span></span>
+              <span class="ln"><span>menunggu yang <em>tak terasa menunggu.</em></span></span>
+            </p>
+            <div class="lounge__small media" data-mask data-cursor="Spa"><img src="img/lounge-2.jpg" alt="Ruang rias dengan wastafel marmer" loading="lazy" data-parallax="0.06"></div>
+          </div>
+          <div class="lounge__big media" data-mask data-cursor="Lounge"><img src="img/lounge.jpg" alt="Lounge terminal privat" loading="lazy" data-parallax="0.08"></div>
+          <div class="lounge__row">
+            <div class="t-small muted" data-reveal data-line>Halim · Ngurah Rai · Seletar</div>
+            <p class="t-default" data-reveal data-line style="--d:.1s">Pemeriksaan imigrasi dan keamanan dilakukan secara privat, dalam hitungan menit.</p>
+            <p class="t-default muted" data-reveal data-line style="--d:.2s">Mobil Anda dapat mengantar langsung hingga ke tangga pesawat — tanpa koper yang perlu digeret.</p>
+            <p class="t-default muted" data-reveal data-line style="--d:.3s">Ruang rapat, spa kecil, dan sommelier yang siap menyiapkan anggur pilihan untuk penerbangan Anda.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section on-dark" id="layanan">
+      <div class="container">
+        <div class="eyebrow t-small" data-reveal data-line>Layanan</div>
+        <div class="giant" data-split data-drift="-6">Layanan</div>
+        <div class="svc">
+          <div class="svc__text">
+            <p class="t-default" data-reveal>Altaire memahami apa yang Anda butuhkan dari sebuah perjalanan — dan apa yang sudah lama ingin Anda serahkan pada ahlinya. Satu concierge, tersedia 24 jam, untuk semuanya.</p>
+            <div class="svc__detail">
+              <div class="svc__num t-wide"><span class="js-svc-num">01</span><small>/04</small></div>
+              <p class="t-default muted js-svc-desc">Koki dan sommelier kami menyusun menu sesuai selera Anda — dari sarapan ringan hingga omakase di ketinggian jelajah.</p>
+            </div>
+          </div>
+          <div class="svc__stage media" data-cursor="Layanan">
+            <img class="is-active" src="img/svc-dining.jpg" alt="Hidangan di dalam kabin" loading="lazy">
+            <img src="img/svc-ground.jpg" alt="Transfer darat" loading="lazy">
+            <img src="img/svc-sky.jpg" alt="Pesawat di atas awan" loading="lazy">
+            <img src="img/svc-crew.jpg" alt="Kabin siap menyambut tamu" loading="lazy">
+          </div>
+          <div class="svc__items">
+            <div class="svc__item is-active" data-svc="0" data-desc="Koki dan sommelier kami menyusun menu sesuai selera Anda — dari sarapan ringan hingga omakase di ketinggian jelajah."><span class="t-lead">Santapan di udara</span><span class="t-small">01</span></div>
+            <div class="svc__item" data-svc="1" data-desc="Sedan, helikopter, atau kapal pesiar — kami mengatur perjalanan dari pintu ke pintu, bahkan sampai ke dermaga."><span class="t-lead">Transfer darat</span><span class="t-small">02</span></div>
+            <div class="svc__item" data-svc="2" data-desc="Kursi kosong pada penerbangan reposisi, hingga 75% lebih hemat. Notifikasi langsung ke ponsel Anda."><span class="t-lead">Empty leg</span><span class="t-small">03</span></div>
+            <div class="svc__item" data-svc="3" data-desc="Pramugari dan pilot yang sama di setiap perjalanan — yang mengingat kebiasaan dan preferensi Anda."><span class="t-lead">Kru pribadi</span><span class="t-small">04</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SAFETY -->
+    <section class="section">
+      <div class="container">
+        <div class="eyebrow t-small" data-reveal data-line>Keselamatan</div>
+        <div class="safety__head">
+          <p class="t-lead-lg" data-scrub>Gagasan tentang benteng pribadi membentuk cara kami <em>memandang keselamatan.</em></p>
+          <div class="badge" data-reveal>
+            <svg viewBox="0 0 200 200" class="badge__ring">
+              <defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+              <text><textPath href="#circ">Keselamatan · Privasi · Presisi · Keselamatan · Privasi · Presisi ·</textPath></text>
+            </svg>
+            <svg class="badge__star" viewBox="0 0 32 32" fill="currentColor"><path d="M16 3l2.6 10.4L29 16l-10.4 2.6L16 29l-2.6-10.4L3 16l10.4-2.6z"/></svg>
+          </div>
+        </div>
+        <div class="safety">
+          <div class="safety__card" data-reveal data-line><span class="idx t-small">01</span><h3>Kru</h3><p class="t-default muted">Dua pilot berpengalaman minimal 5.000 jam terbang di setiap penerbangan.</p></div>
+          <div class="safety__card" data-reveal data-line style="--d:.1s"><span class="idx t-small">02</span><h3>Standar</h3><p class="t-default muted">Audit operator berstandar internasional dan perawatan di bengkel resmi pabrikan.</p></div>
+          <div class="safety__card" data-reveal data-line style="--d:.2s"><span class="idx t-small">03</span><h3>Privasi</h3><p class="t-default muted">Manifest tertutup, kerahasiaan penuh, tanpa jejak di publik.</p></div>
+          <div class="safety__card" data-reveal data-line style="--d:.3s"><span class="idx t-small">04</span><h3>Teknologi</h3><p class="t-default muted">Wi-Fi satelit, avionik terbaru, dan pemantauan penerbangan 24/7.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HANGAR -->
+    <section class="hangar">
+      <div class="media"><img src="img/hangar.jpg" alt="Jet privat di bawah cahaya malam" loading="lazy" data-parallax="0.15"></div>
+      <div class="hangar__shade"></div>
+      <div class="hangar__body">
+        <div class="hangar__num">
+          <div class="t-small" data-reveal>Siaga</div>
+          <div class="giant hangar__big" data-split>24/7</div>
+        </div>
+        <p class="t-default" data-reveal>Di klub kami, setiap tamu diperlakukan sebagai yang utama. Jet siaga, kru siaga, kapan pun Anda memutuskan.</p>
+        <p class="t-default" data-reveal style="--d:.1s">Satu panggilan cukup — kami mengurus izin terbang, slot, katering, dan semua sisanya.</p>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta-wrap">
+      <div class="cta__bg" aria-hidden="true">
+        <div class="cta__row js-cta-row" data-speed="1"><span>Singapura · Tokyo · Dubai · Bali · London · Maladewa · Labuan Bajo · Sydney · </span><span>Singapura · Tokyo · Dubai · Bali · London · Maladewa · Labuan Bajo · Sydney · </span></div>
+        <div class="cta__row js-cta-row" data-speed="-1"><span>Paris · Seoul · Hong Kong · Zürich · Doha · Phuket · New York · Bangkok · </span><span>Paris · Seoul · Hong Kong · Zürich · Doha · Phuket · New York · Bangkok · </span></div>
+      </div>
+      <div class="container cta">
+        <div class="t-small" data-reveal>Mulai perjalanan</div>
+        <h2 class="lines" data-lines>
+          <span class="ln"><span>Ke mana kita</span></span>
+          <span class="ln"><span>terbang hari ini?</span></span>
+        </h2>
+        <button class="btn btn--round btn--dark js-open-modal" data-reveal data-magnetic aria-label="Pesan penerbangan">
+          <span><svg class="arrow" viewBox="0 0 32 12" fill="none" stroke="currentColor"><path d="M0 6h30M25 1l5 5-5 5"/></svg></span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer on-dark">
+    <div class="footer__top">
+      <div class="footer__col" data-reveal>
+        <div class="t-small muted">Kantor</div>
+        <p class="t-default" style="margin:0">Terminal Privat Halim<br>Jl. Halim Perdanakusuma<br>Jakarta Timur 13610</p>
+      </div>
+      <div class="footer__col" data-reveal style="--d:.1s">
+        <div class="t-small muted">Kontak</div>
+        <a class="t-default u-link" href="tel:+622150001234">+62 21 5000 1234</a>
+        <a class="t-default u-link" href="mailto:charter@altaire.example">charter@altaire.example</a>
+      </div>
+      <div class="footer__col t-small" data-reveal style="--d:.2s">
+        <div class="muted">Navigasi</div>
+        <a class="u-link" href="#tentang">Tentang</a>
+        <a class="u-link" href="#armada">Armada</a>
+        <a class="u-link" href="#rute">Rute</a>
+        <a class="u-link" href="#layanan">Layanan</a>
+      </div>
+      <div class="footer__col" data-reveal style="--d:.3s">
+        <div class="t-small muted">Konsultasi</div>
+        <button class="btn btn--light js-open-modal" data-magnetic><span>Pesan Penerbangan</span></button>
+      </div>
+    </div>
+    <div class="footer__brand t-wide" data-split>Altaire</div>
+    <div class="footer__bottom t-small muted">
+      <span>© 2026 Altaire Private Aviation</span>
+      <span>Foto: Wikimedia Commons (CC BY-SA / CC0)</span>
+      <a href="#top" class="u-link">Kembali ke atas ↑</a>
+    </div>
+  </footer>
+
+  <!-- ENQUIRY MODAL -->
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal__bg js-close-modal"></div>
+    <div class="modal__panel">
+      <button class="modal__close t-small js-close-modal">Tutup
+        <svg viewBox="0 0 20 20" stroke="currentColor" fill="none"><path d="M2 2l16 16M18 2L2 18"/></svg>
+      </button>
+      <div>
+        <div class="t-small muted">Permintaan penerbangan</div>
+        <h2 id="modal-title" class="t-lead" style="font-family:var(--f-serif);text-transform:none;margin-top:1rem">Ceritakan rencana Anda — kami kembali dalam 15 menit.</h2>
+      </div>
+      <form class="form t-small" novalidate>
+        <div class="trip-type">
+          <label class="chip"><input type="radio" name="trip" value="oneway" checked><span>Sekali jalan</span></label>
+          <label class="chip"><input type="radio" name="trip" value="return"><span>Pulang-pergi</span></label>
+          <label class="chip"><input type="radio" name="trip" value="multi"><span>Multi-kota</span></label>
+        </div>
+        <div class="field half"><label for="f-from">Dari</label><input id="f-from" name="from" placeholder="Jakarta (HLP)" required></div>
+        <div class="field half"><label for="f-to">Ke</label><input id="f-to" name="to" placeholder="Bali (DPS)" required></div>
+        <div class="field half"><label for="f-date">Tanggal</label><input id="f-date" name="date" type="date" required></div>
+        <div class="field half"><label for="f-pax">Tamu</label>
+          <select id="f-pax" name="pax"><option>1–4</option><option>5–8</option><option>9–14</option><option>15–19</option></select>
+        </div>
+        <div class="field half"><label for="f-name">Nama</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="field half"><label for="f-phone">Telepon</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required></div>
+        <div class="field"><label for="f-msg">Catatan</label><textarea id="f-msg" name="msg" placeholder="Hewan peliharaan, katering khusus, transfer darat…"></textarea></div>
+        <label class="consent"><input type="checkbox" required> Saya menyetujui pemrosesan data pribadi sesuai kebijakan privasi.</label>
+        <button class="btn btn--fill" type="submit"><span>Kirim permintaan</span></button>
+      </form>
+      <div class="form__done">
+        <p class="t-lead-lg">Terima kasih.</p>
+        <p class="t-default muted">Concierge kami akan segera menghubungi Anda.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="cookie t-small">
+    <span>Situs ini menggunakan cookie</span>
+    <button class="btn btn--light js-cookie"><span>Terima</span></button>
+  </div>
+
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
